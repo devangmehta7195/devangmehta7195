@@ -27,7 +27,7 @@ Previously worked with LG Electronics Canada supporting enterprise IT operations
 
 Automated AWS infrastructure provisioning and server configuration using Terraform, Ansible, Jenkins, and Linux.
 
-🔗 Repository: https://github.com/devangmehta7195
+🔗 Repository: https://github.com/devangmehta7195/terraform-ansible-jenkins-aws-automation
 
 ---
 
@@ -35,7 +35,7 @@ Automated AWS infrastructure provisioning and server configuration using Terrafo
 
 Automated Jenkins backup and restore workflow using AWS S3, shell scripting, and cron jobs.
 
-🔗 Repository: https://github.com/devangmehta7195
+🔗 Repository: https://github.com/devangmehta7195/jenkins-backup-disaster-recovery-aws
 
 ---
 
@@ -43,7 +43,7 @@ Automated Jenkins backup and restore workflow using AWS S3, shell scripting, and
 
 Highly available WordPress deployment using AWS CloudFormation, Auto Scaling, and Route53 monitoring.
 
-🔗 Repository: https://github.com/devangmehta7195
+🔗 Repository: https://github.com/devangmehta7195/aws-wordpress-cloudformation-infrastructure
 
 ---
 
